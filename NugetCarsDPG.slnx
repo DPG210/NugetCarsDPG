@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NugetCarsDPG/NugetCarsDPG.csproj" />
+  <Project Path="NugetTestingCars/NugetTestingCars.csproj" />
+</Solution>
